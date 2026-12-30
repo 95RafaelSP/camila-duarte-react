@@ -38,3 +38,5 @@ print/
 *.njsproj
 *.sln
 *.sw?
+
+.vercel
